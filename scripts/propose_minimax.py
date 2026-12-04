@@ -104,7 +104,7 @@ def main() -> int:
     model = (
         os.environ.get("MINIMAX_MODEL", "").strip()
         or env.get("MINIMAX_MODEL", "").strip()
-        or "MiniMax-M3"
+        or "MiniMax-M4"
     )
     prompt = (
         "Return ONLY one Aura line of the form "
